@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+}
+
+header {
+  background-color: burlywood;
+}
+
+.cabeça nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+
+main{
+    display: flex;
+    justify-content: center;
+      align-items: center;
+ 
+    
+}
+.menu {
+  background-color: rgb(163, 137, 102);
+  height: 300px;
+  width: 500px;
+  border-radius: 20px;
+  padding: 20px;
+margin-top: 30px;
+}
+
+div{
+    color: white;
+    line-height: 50px;
+}
+ div h1{
+    color: aquamarine;
+   text-align: center;
+ }
+ h2{
+    font-size: 40px;
+     color: black;
+ }
+
+ form{
+    gap: 30px;
+
+  font-size: 25px;
+ }
