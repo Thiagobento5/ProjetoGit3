@@ -3,13 +3,14 @@
 }
 
 header {
-  background-color: burlywood;
+  background-color: brown;
 }
 
 .cabeça nav {
   display: flex;
   justify-content: space-around;
   padding: 20px;
+  align-items: center;
 }
 
 
@@ -22,28 +23,80 @@ main{
 }
 .menu {
   background-color: rgb(163, 137, 102);
-  height: 300px;
-  width: 500px;
-  border-radius: 20px;
-  padding: 20px;
-margin-top: 30px;
+  height: 500px;
+  width: 100%;
+  padding: 10px;
 }
 
-div{
-    color: white;
-    line-height: 50px;
+div {
+  color: brown;
+  line-height: 45px;
 }
- div h1{
-    color: aquamarine;
-   text-align: center;
- }
- h2{
-    font-size: 40px;
-     color: black;
- }
 
- form{
-    gap: 30px;
+.cabeça {
+  color: white;
+}
+ul {
+  line-height: 30px;
+}
 
+div h1 {
+  color: black;
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: -50px;
+}
+
+h2 {
+  font-size: 40px;
+  color: black;
+  margin-bottom: 10px;
+
+  margin-left: 95px;
+}
+
+.informações {
+  width: 100%;
+  text-align: center;
+  background-color: rgba(245, 245, 220, 0.274);
+  border-radius: 15px;
+}
+
+form {
   font-size: 25px;
- }
+  margin-left: 535px;
+
+  text-align: left;
+}
+
+button {
+  padding: 5px;
+  border-radius: 10px;
+  width: 400px;
+  border: none;
+  background-color: brown;
+  color: white;
+}
+
+.tituloImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tituloImg img {
+  width: auto;
+  height: 300px;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: brown;
+  height: 100px;
+}
+
+footer h1 {
+  color: white;
+}
